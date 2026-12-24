@@ -1,4 +1,4 @@
-# x-findergit clone <YOUR_REPO_URL>
+# x-findergit clone <sb_publishable_obffqFPtaJ1S_fmNfzunzw_UlDBUlHI>
 cd notes-and-projects
 echo "# My First Update" >> README.md
 git add README.md
